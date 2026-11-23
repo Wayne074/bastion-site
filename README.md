@@ -4,27 +4,27 @@ Single-page static site for **Bastion Security Research** (*We Find What Others 
 Plain HTML + CSS + vanilla JavaScript. No framework, no build step, no backend, no external
 requests (system fonts, no CDNs, no analytics/trackers, no API calls).
 
-## ⚠️ TODO before launch — contact email
+## Live site
 
-The contact address is a **placeholder** (`contact@example.com`).
+- Primary: **https://bastionresearchlab.tech/** (Hostinger web hosting; public lab name *Bastion Research Lab*)
+- Mirror: https://wayne074.github.io/bastion-site/ (GitHub Pages)
 
-1. Open `js/config.js`.
-2. Change `CONTACT_EMAIL` to the real address and set `CONTACT_IS_PLACEHOLDER: false`
-   (this also removes the yellow "Placeholder address" notice in the Contact section).
-3. Optional (only matters for visitors with JavaScript disabled): find/replace
-   `contact@example.com` in `index.html` (4 `mailto:` fallbacks).
+Contact address: `bastionsecurityresearch@gmail.com`, set in `js/config.js` (`CONTACT_EMAIL`), with
+`mailto:` fallbacks in `index.html` for visitors without JavaScript.
 
 ## Files
 
 ```
 index.html                 the whole site (sections 1–7, footer, Observation Room overlay)
 css/styles.css             all styles (mobile-first breakpoints at 1080/960/720px, reduced-motion support)
-js/config.js               contact email placeholder + default Observation Room scenario
+js/config.js               contact email + default Observation Room scenario
 js/main.js                 nav, scroll reveals, contact links, AI Frontier network animation
 js/observation.js          Observation Room player (Play/Pause/Restart/Skip, transcript, board, sample report)
 js/scenarios/demo-001.js   scripted dialogue/data for CASE DEMO-001 (fictional)
 assets/                    optimized logo (WebP + JPEG, 768/1200w), cat-head favicon/icons, OG image
 _headers                   security headers for Cloudflare Pages (ignored elsewhere)
+.htaccess                  Apache/LiteSpeed (Hostinger): HTTPS redirect, security headers + CSP, caching, no listings
+robots.txt, sitemap.xml    crawler hints for bastionresearchlab.tech
 .nojekyll                  tells GitHub Pages to serve files as-is
 _source/logo-original.png  full-size master logo (NOT needed for deploy; excluded by .gitignore and the zip)
 screenshots/               local verification screenshots (not needed for deploy)
@@ -51,6 +51,13 @@ updating the board, room status, and agent statuses), and the sample `report`.
   shape (e.g. from a reviewed JSON file). The player and page don't need rebuilding.
 
 Everything shown is scripted and labeled fictional; nothing connects to any internal workspace.
+
+## Deploy — Hostinger (current production)
+
+Upload the deploy files (everything except `_source/`, `screenshots/`, `.git`, zips) into the
+website's `public_html/` — via hPanel File Manager (upload `bastion-site-hostinger.zip`, then Extract),
+FTP, or the Hostinger API/MCP `hosting_deploy` with a directory path. `.htaccess` forces HTTPS
+(enable the free SSL certificate in hPanel → Security → SSL first) and sets the security headers.
 
 ## Deploy — GitHub Pages (free)
 
