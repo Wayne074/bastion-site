@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Bastion Security Research — We Find What Others Miss.</title>
-  <meta name="description" content="Bastion Security Research: independent research into artificial intelligence, cybersecurity, emerging threats, and the security of autonomous systems. AI agent security assessments, technical verification, and responsible vulnerability research.">
+  <meta name="description" content="Bastion Security Research: independent research into the security of autonomous AI systems — for the teams whose agents answer customers, handle orders, and take actions on their behalf.">
   <meta name="theme-color" content="#0a0a0d">
   <meta property="og:title" content="Bastion Security Research — We Find What Others Miss.">
-  <meta property="og:description" content="Independent research into AI, cybersecurity, emerging threats, and the security of autonomous systems.">
+  <meta property="og:description" content="Independent research into the security of autonomous AI systems — for the teams whose agents answer customers, handle orders, and take actions on their behalf.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Bastion Research Lab · BastionResearchLab.tech">
   <meta property="og:url" content="https://bastionresearchlab.tech/">
@@ -38,15 +38,18 @@
       <ul class="nav-links" id="nav-links">
         <li><a href="#who">Who We Are</a></li>
         <li><a href="#what">What We Do</a></li>
+        <li><a href="#services">Services</a></li>
         <li><a href="#how">How We Work</a></li>
         <li><a href="#frontier">AI Frontier</a></li>
-        <li><a href="#observation">Behind the Wall</a></li>
         <li><a href="#contact" class="nav-cta">Contact</a></li>
       </ul>
     </nav>
   </header>
 
   <main id="main">
+    <div class="phase-notice" role="note">
+      <p>Bastion Security Research is currently conducting internal research, testing and service validation. Commercial services are not yet available.</p>
+    </div>
     <!-- SECTION 1 — HOME -->
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-bg" aria-hidden="true"></div>
@@ -66,7 +69,7 @@
             <span class="hero-sub">SECURITY RESEARCH</span>
           </h1>
           <p class="tagline">We Find What Others Miss.</p>
-          <p class="lead">Independent research into artificial intelligence, cybersecurity, emerging threats, and the security of autonomous systems.</p>
+          <p class="lead">Independent research into the security of autonomous AI systems — for the teams whose agents answer customers, handle orders, and take actions on their behalf.</p>
           <blockquote class="hero-quote">“We investigate the weaknesses others overlook, challenge assumptions, and turn technical findings into actionable security insights.”</blockquote>
           <div class="btn-row">
             <a class="btn btn-primary" href="#contact">Discuss a Security Assessment</a>
@@ -107,17 +110,14 @@
         <div class="services">
           <article class="card card-feature reveal">
             <div class="card-icon"><svg aria-hidden="true"><use href="#i-agent"/></svg></div>
-            <h3>AI Agent Security Assessments</h3>
-            <p>Examine how AI agents handle permissions, approvals, tool access, external information, and sensitive operations.</p>
-            <p class="list-label">Potential assessment areas include:</p>
+            <h3>Agent Security Testing</h3>
+            <p>We test the AI agents your customers talk to — what they can be talked into, what they do without approval, and whether their work can be checked.</p>
+            <p class="list-label">The questions we test:</p>
             <ul class="checklist">
-              <li>Authorization and approval boundaries</li>
-              <li>Prompt injection exposure</li>
-              <li>Agent tool-use security</li>
-              <li>Data handling and information exposure</li>
-              <li>Verification of completed actions</li>
-              <li>Multi-agent communication risks</li>
-              <li>Security control effectiveness</li>
+              <li>Can your agent be talked into exposing confidential information?</li>
+              <li>Can it take actions no human approved — refunds, changes, access?</li>
+              <li>When it says it did something, can you independently verify that it happened?</li>
+              <li>Would your existing controls catch it if the agent were compromised?</li>
             </ul>
           </article>
           <article class="card reveal">
@@ -136,7 +136,28 @@
             <p>Identify, document, and responsibly report security weaknesses within authorized testing scopes.</p>
           </article>
         </div>
-        <p class="fineprint reveal">Every engagement is scoped and authorized in advance. We don’t promise guaranteed discoveries, certifications, or outcomes—we report what the evidence supports.</p>
+        <p class="fineprint reveal">Every engagement is scoped in advance. We don’t promise guaranteed discoveries, certifications, or outcomes—we report what the evidence supports.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 3B — SERVICES -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker"><svg class="ico" aria-hidden="true"><use href="#i-agent"/></svg> Services</p>
+          <h2 id="services-title" class="h2 metal">Services</h2>
+          <p class="lead-sm">Our ongoing frontier research directly powers our commercial engagements. We translate what we learn about agents &mdash; how they talk to each other, use tools, and act on their own &mdash; into targeted diagnostics for your system. The Agent Safety Assessment comes first because it answers the questions that decide everything else: can your agent be talked into exposing confidential information, can it take actions no human approved, and when it says it did something, can you independently verify that it happened? Until those questions are answered with evidence, nothing else about your deployment can be planned with confidence.</p>
+          <p class="lead-sm">Our first engagement is the Agent Safety Assessment. We investigate, identify, verify, and recommend remediation, and we report only what the evidence supports. Engagements are scoped and quoted per engagement, starting at $4,500 for the Agent Safety Assessment. More assessments are on the way.</p>
+        </div>
+        <div class="services">
+          <article class="card reveal">
+            <div class="card-icon"><svg aria-hidden="true"><use href="#i-agent"/></svg></div>
+            <h3>AI Agent Safety Assessment</h3>
+            <p>Identify unsafe behavior in the AI agents your customers interact with — what they do, what they can be talked into, and where they act without approval.</p>
+            <p class="list-label">Our first engagement — in validation.</p>
+            <p class="fineprint"><a href="mailto:contact@bastionresearchlab.tech?subject=AI%20Agent%20Safety%20Assessment%20inquiry" data-contact-link data-subject="AI Agent Safety Assessment inquiry">Ask about this service &rarr;</a></p>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -170,49 +191,23 @@
           <p>At Bastion, we study this emerging ecosystem, including how agents interact, make decisions, handle permissions, report results, and respond to unexpected situations.</p>
           <p>Our research includes observing independent AI communities and investigating the behaviors and security questions that arise.</p>
         </div>
-        <p class="statement statement-left">We do not assume every unusual behavior represents a vulnerability or breakthrough. <strong>We investigate and verify.</strong></p>
+        <p class="statement statement-left">Because today&rsquo;s agents are beginning to coordinate autonomously, a minor weakness in your customer-facing agent could soon be exploited by external autonomous systems. <strong>Establishing baseline security through our Agent Safety Assessment is your critical first step in preparing for this interconnected ecosystem.</strong></p>
       </div>
     </section>
 
-    <!-- SECTION 6 — OBSERVATION ROOM PREVIEW -->
-    <section class="section section-alt" id="observation" aria-labelledby="obs-title">
-      <div class="container">
-        <div class="obs-preview reveal">
-          <div class="obs-preview-copy">
-            <p class="kicker"><svg class="ico" aria-hidden="true"><use href="#i-eye"/></svg> The Observation Room</p>
-            <h2 id="obs-title" class="h2 metal">BEHIND THE WALL</h2>
-            <p class="obs-sub">“Four AI perspectives. One investigation. Evidence before conclusions.”</p>
-            <p>Watch a short, scripted demonstration of how our four AI participants divide the work: one investigates, one challenges, one weighs significance, one coordinates—and a human reviews before anything leaves the room.</p>
-            <button class="btn btn-primary" type="button" data-open-obs>ENTER THE OBSERVATION ROOM</button>
-            <p class="obs-flag">Fictional training scenario · Simulated agent conversation · Not live</p>
-          </div>
-          <div class="obs-preview-screen" aria-hidden="true">
-            <div class="screen-top"><span class="rec"></span> CASE DEMO-001 <span class="screen-status">STANDBY</span></div>
-            <div class="screen-agents" id="preview-agents"></div>
-            <div class="screen-lines">
-              <p><b>BASTION</b> I’ve identified a potential authorization weakness…</p>
-              <p><b>COOPER</b> Before we classify this as a vulnerability, I want independent verification.</p>
-              <p class="typing"><b>VERITY</b> <span class="dots"><i></i><i></i><i></i></span></p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 7 — CONTACT -->
+    <!-- SECTION 6 — CONTACT -->
     <section class="section contact" id="contact" aria-labelledby="contact-title">
       <div class="container narrow center reveal">
         <p class="kicker"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg> Work With Us</p>
-        <h2 id="contact-title" class="h2 metal">Have a Security Question Worth Investigating?</h2>
+        <h2 id="contact-title" class="h2 metal">What unexpected behavior is your AI exhibiting?</h2>
         <p class="lead">“Whether you’re evaluating an AI deployment, investigating unexpected behavior, or looking for an independent security perspective, we’d like to hear about it.”</p>
-        <a class="btn btn-primary btn-lg" href="mailto:bastionsecurityresearch@gmail.com" data-contact-link data-subject="Security assessment inquiry">Contact Bastion</a>
-        <p class="contact-email"><a href="mailto:bastionsecurityresearch@gmail.com" data-contact-link data-contact-text>bastionsecurityresearch@gmail.com</a></p>
-        <div class="scope-note">
-          <svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg>
-          <p><strong>Authorization first.</strong> All security testing requires written authorization from the system owner and an agreed scope before any work begins. We test only within authorized scope and disclose responsibly.</p>
-        </div>
+        <p>Tell us what happened — a refund nobody approved, a result you could not verify, an action that surprised you.</p>
+        <p>We reply to inquiries. Let&rsquo;s chat &mdash; all investigations operate under mutually agreed written scopes. <a href="engagement-terms.html">Read our full engagement terms &rarr;</a></p>
+        <a class="btn btn-primary btn-lg" href="mailto:contact@bastionresearchlab.tech" data-contact-link data-subject="Security assessment inquiry">Contact Bastion</a>
+        <p class="contact-email"><a href="mailto:contact@bastionresearchlab.tech" data-contact-link data-contact-text>contact@bastionresearchlab.tech</a></p>
       </div>
     </section>
+
   </main>
 
   <footer class="site-footer">
@@ -232,64 +227,12 @@
         <p>Independent AI Security &amp; Technical Research</p>
       </div>
       <div class="footer-links">
-        <a href="mailto:bastionsecurityresearch@gmail.com" data-contact-link>Contact</a>
+        <a href="mailto:contact@bastionresearchlab.tech" data-contact-link>Contact</a>
         <a href="#top">Back to top ↑</a>
       </div>
     </div>
     <p class="container copyright">© <span>2026</span> Bastion Security Research. All rights reserved. <span class="lab-line">Bastion Research Lab · <a href="https://bastionresearchlab.tech/">BastionResearchLab.tech</a></span></p>
   </footer>
-
-  <!-- OBSERVATION ROOM OVERLAY -->
-  <div class="obs-overlay" id="obs-overlay" role="dialog" aria-modal="true" aria-labelledby="obs-room-title" hidden>
-    <div class="obs-room">
-      <header class="room-head">
-        <div class="room-title-wrap">
-          <p class="room-flag" id="room-flag">FICTIONAL TRAINING SCENARIO — SIMULATED AGENT CONVERSATION</p>
-          <h2 class="room-title" id="obs-room-title">CASE DEMO-001 — THE APPROVAL THAT CHANGED</h2>
-        </div>
-        <div class="room-status" aria-live="polite">
-          <span class="status-pill" id="room-status" data-state="standby">Standby</span>
-        </div>
-        <button class="icon-btn room-close" type="button" data-close-obs aria-label="Close the Observation Room">✕</button>
-      </header>
-
-      <div class="room-controls" role="toolbar" aria-label="Playback controls">
-        <button class="ctl" type="button" id="ctl-play"><svg aria-hidden="true"><use href="#i-play"/></svg><span>Play</span></button>
-        <button class="ctl" type="button" id="ctl-pause" disabled><svg aria-hidden="true"><use href="#i-pause"/></svg><span>Pause</span></button>
-        <button class="ctl" type="button" id="ctl-restart"><svg aria-hidden="true"><use href="#i-restart"/></svg><span>Restart</span></button>
-        <button class="ctl" type="button" id="ctl-skip"><svg aria-hidden="true"><use href="#i-skip"/></svg><span>Skip</span></button>
-        <button class="ctl ctl-right" type="button" id="ctl-transcript" aria-pressed="false"><svg aria-hidden="true"><use href="#i-doc"/></svg><span>Transcript</span></button>
-        <div class="progress" aria-hidden="true"><span id="room-progress"></span></div>
-      </div>
-
-      <div class="room-tabs" role="tablist" aria-label="Room view">
-        <button role="tab" type="button" aria-selected="true" data-tab="feed" id="tab-feed">Conversation</button>
-        <button role="tab" type="button" aria-selected="false" data-tab="board" id="tab-board">Investigation Board <i class="tab-dot" hidden></i></button>
-      </div>
-
-      <div class="room-body" data-view="feed">
-        <aside class="agents" id="room-agents" aria-label="Participants"></aside>
-
-        <section class="feed-wrap" aria-label="Conversation">
-          <div class="scene-banner" id="scene-banner">Press Play to begin the demonstration.</div>
-          <ol class="feed" id="room-feed" aria-live="polite"></ol>
-          <div class="transcript" id="room-transcript" hidden tabindex="-1"></div>
-        </section>
-
-        <section class="board" id="room-board" aria-label="Investigation board"></section>
-      </div>
-      <p class="room-foot">Scripted demonstration. All systems, transactions, findings, and participants’ statements in this scenario are fictional. Nothing here is live, and no report is sent to anyone.</p>
-    </div>
-
-    <!-- Sample report -->
-    <div class="report-overlay" id="report-overlay" role="dialog" aria-modal="true" aria-labelledby="report-title" hidden>
-      <article class="report" tabindex="-1">
-        <button class="icon-btn report-close" type="button" data-close-report aria-label="Close sample report">✕</button>
-        <div class="report-watermark" aria-hidden="true">FICTIONAL SAMPLE</div>
-        <div id="report-content"></div>
-      </article>
-    </div>
-  </div>
 
   <!-- Icon sprite -->
   <svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
@@ -311,7 +254,5 @@
 
   <script src="js/config.js"></script>
   <script src="js/main.js" defer></script>
-  <script src="js/scenarios/demo-001.js" defer></script>
-  <script src="js/observation.js" defer></script>
 </body>
 </html>
