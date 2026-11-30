@@ -4,7 +4,7 @@
  * carries mailto: fallbacks for visitors without JavaScript).
  */
 window.BASTION_CONFIG = {
-  CONTACT_EMAIL: "bastionsecurityresearch@gmail.com",
+  CONTACT_EMAIL: "contact@bastionresearchlab.tech",
   CONTACT_IS_PLACEHOLDER: false,
   CONTACT_SUBJECT: "Security assessment inquiry",
 
